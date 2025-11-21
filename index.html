@@ -54,6 +54,25 @@
         border-radius: 10px;
         box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
       }
+      .submit-btn{
+        background-color:rgb(255, 128, 0);
+        border:none;
+      }
+      .submit-btn:hover{
+        background-color: orangered;
+      }
+      .reset-btn{
+        background-color: green;
+        border:none;
+      }
+      .reset-btn:hover{
+        background-color: rgb(2, 73, 2);
+      }
+      .heading {
+  background: linear-gradient(to right, #ff671f, #046a38);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
 
       footer {
         text-align: center;
@@ -74,7 +93,7 @@
         <!-- Query Form -->
         <div class="col-lg-6 col-md-12">
           <div class="Query-form h-100">
-            <h2 class="text-center mb-4">Query Form</h2>
+            <h2 class="text-center mb-4 heading">Query Form</h2>
             <form>
               <div class="mb-3">
                 <label class="form-label">Full Name</label>
@@ -101,7 +120,7 @@
                 <input class="form-control" type="file" />
               </div>
               <div class="col-12">
-                <button class="btn btn-primary mt-3" type="submit"> Submit form </button>
+                <button class=" mt-3 submit-btn text-white p-2 rounded-2" type="submit"> Submit form </button>
               </div>
             </form>
           </div>
@@ -110,21 +129,21 @@
         <!-- Map -->
         <div class="col-lg-6 col-md-12">
           <div class="contact-info mb-4">
-              <h2 class="text-center mb-3">Our Office Details</h2>
+              <h2 class="text-center mb-3 heading">Our Office Details</h2>
               <p>
                 <strong>📍 Address:</strong>
                 Satyabama Complex, 301, KPHB Main Rd, Opp. Sai Baba Temple,
                 Bhagya Nagar Colony, Hyderabad, Telangana 500085
               </p>
               <p><strong>📞 Phone:</strong> +91 98765 43210</p>
-              <p><strong>✉️ Email:</strong> info@company.com</p>
+              <p><strong>✉️ Email:</strong> smartsevaforpeople@gmail.com</p>
             </div>
           <div class="map-section">
             <div id="map"></div>
 
             <div class="text-center mt-3 d-flex flex-wrap justify-content-center gap-3">
-              <button id="getLocationBtn" class="btn btn-primary">Get Directions</button>
-              <button id="resetMapBtn" class="btn btn-secondary">Reset Map</button>
+              <button id="getLocationBtn" class=" submit-btn text-white p-2 rounded-2">Get Directions</button>
+              <button id="resetMapBtn" class=" reset-btn text-white p-2 rounded-2">Reset Map</button>
             </div>
           </div>
         </div>
@@ -138,7 +157,8 @@
     <!-- ================= MAP SCRIPT ================= -->
     <script>
       /* ------------ OFFICE LOCATION ------------- */
-      const officeCoords = [17.4959773, 78.4027488]; //17.495977321215925, 78.40274888330228
+      const officeCoords = [17.494409, 78.403194]; 
+    //   17.494409409472752, 78.40319427589814
 
       /* ------------ INITIALIZE MAP ------------- */
       const map = L.map("map").setView(officeCoords, 15);
